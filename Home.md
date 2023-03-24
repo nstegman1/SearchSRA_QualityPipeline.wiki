@@ -87,7 +87,7 @@ Anmol: Testing code
 
 Here is the table of what group members will be roughly doing each week:
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Week | Happenings | Yari | Mads | Natalie | Anmol
 -- | -- | -- | -- | -- | --
