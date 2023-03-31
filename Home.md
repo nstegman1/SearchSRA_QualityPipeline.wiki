@@ -91,6 +91,7 @@ Here is the table of what group members will be roughly doing each week:
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-558ab8ec-7fff-000d-31e6-d03a9b9c4beb">
 
+
 Week | Happenings | Yari | Mads | Natalie
 -- | -- | -- | -- | --
 March 20-24 | Design Document, Initial Presentation | Goals and non-goals, meet Dr. P, plan weekly milestones | Description of problem, meet with Dr. P | Background Information, meet with Dr. P, organize design document, update github repo,
