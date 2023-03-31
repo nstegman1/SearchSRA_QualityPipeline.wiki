@@ -88,15 +88,21 @@ Here is the table of what group members will be roughly doing each week:
 
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-Week | Happenings | Yari | Mads | Natalie | Anmol
--- | -- | -- | -- | -- | --
-March 20-24 | Design Document, Initial Presentation | Goals and non-goals, meet Dr. P, plan weekly milestones | Description of problem, meet with Dr. P | Background Information, meet with Dr. P, organize design document, update github repo, | meet with Dr. P, help with milestones and document design
-March 27-31 | Repo Check #1, 5-min Progress Presentation | Update Repo, make progress presentation #1 | Test Natalie's code, help with progress PPT #1, implementation research | Get test data to start coding pipeline, Start with Running SRASearch and fastq-dump | Test Natalie's code, help with progress PPT #1
-April 3-7 | Easter Break | Test Natalie's code, help with getting correct Biopython | Test Natalie's code, keep github up to date | Work on getting quality from SearchSRA output | Test Natalie's code, help with SearchSRA output and Biopython
-April 10-14 | Repo Check #2, 5-min Progress Presentation | Test Natalie's code, update application note, progress PPT #2 | Test Natalie's code, help with progress PPT #2 | Filter fastq files based on cacluated quality scores, Meet with Dr. P | Test Natalie's code, help with progress PPT #2, keep repo updated.
-April 17-21 | Repo Check #3, rough draft app note | Test Natalie's code, Rough draft app note | Test Natalie's code and format .csv file, edit rough draft app note | use a real dataset from Dr. P | Test Natalie's code, help with rough draft app
-April 24-28 | Final Presentation | Continue work on application, final presentation | continue work on testing code and updating code documenation | integrate feedback from hacking activity, edit final presentation | continue to test code, keep repo updated
-May 1-5 | Final Project Code, Final App Code | finalize final app | test final project code | finalize code and documentation | help finalize app and test final code
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-558ab8ec-7fff-000d-31e6-d03a9b9c4beb">
+
+Week | Happenings | Yari | Mads | Natalie
+-- | -- | -- | -- | --
+March 20-24 | Design Document, Initial Presentation | Goals and non-goals, meet Dr. P, plan weekly milestones | Description of problem, meet with Dr. P | Background Information, meet with Dr. P, organize design document, update github repo,
+March 27-31 | Repo Check #1, 5-min Progress Presentation | Update Repo, make progress presentation #1 | Comment Natalie's code, help with progress PPT #1, research bam and pileup files, update repo | Get test data to start coding pipeline, Start with Running SRASearch and fastq-dump
+April 3-7 | Easter Break | Test Natalie's code, help with getting correct Biopython | Test Natalie's code, keep github up to date | Work on getting quality from SearchSRA output
+April 10-14 | Repo Check #2, 5-min Progress Presentation | Test Natalie's code, update application note, progress PPT #2, update repo | Test Natalie's code, help with progress PPT #2, update repo | Filter fastq files based on calculated quality scores, Meet with Dr. P
+April 17-21 | Repo Check #3, rough draft app note | Test Natalie's code, Rough draft app note, update repo | Test Natalie's code and format .csv file, edit rough draft app note, update repo | Use a real dataset from Dr. P
+April 24-28 | Final Presentation | Continue work on application, final presentation | Continue work on testing code and updating code documentation | Integrate feedback from hacking activity, edit final presentation
+May 1-5 | Final Project Code, Final App Code | Finalize final app | Test final project code | Finalize code and documentation
+
+</b>
+
 
 
 
