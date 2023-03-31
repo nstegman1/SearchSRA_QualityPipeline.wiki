@@ -82,7 +82,6 @@ Mads: Testing code, documentation of code writing, finding test code
 
 Natalie: Bulk of coding pipeline, updating repository, testing code
 
-Anmol: Testing code
 
 
 Here is the table of what group members will be roughly doing each week:
