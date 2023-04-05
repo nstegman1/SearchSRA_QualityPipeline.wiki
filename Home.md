@@ -66,7 +66,8 @@ https://github.com/ncbi/sra-tools
 
 The Python pipeline will first read in a .fasta file. This would most likely be a virus genome used. Input the .fasta file into the SearchSRA tool and run it to find the matches between the SRA database. SearchSRA compares the .fasta file to the metagenomes in the SRA database and returns hits, which are .sra files where there is a match to the viral genome to the metagenome. Then, we will read in the .sra file, and use SRAToolKit to split the SRA files into paired .fastq files. Using Bowtie2, align the input .fasta file to the acquired .fastq files, which generate a .sam file. After deciding what needs to be filtered using Biopython, the .sam files will be sorted by the number of places that the input is matched to a place within the .sam file in descending order. A .csv file will be made to display this information. The output will contain a folder with the .fastq files that have the input .fasta file matches to multiple places within a given .fastq file. 
 
-![Design Document Flowchart](https://user-images.githubusercontent.com/125703056/229228904-cdf7b49a-b91e-440f-a9b5-bc4b69acde40.jpg)
+![Design Document Flowchart - Frame 1](https://user-images.githubusercontent.com/125703056/230231208-675ef7e3-ef30-46ef-8330-b3eb4cdd931a.jpg)
+
 
 
 # Milestones
