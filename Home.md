@@ -89,13 +89,6 @@ Natalie: Bulk of coding pipeline, updating repository, testing code
 
 Here is the table of what group members will be roughly doing each week:
 
-<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
-
-
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-558ab8ec-7fff-000d-31e6-d03a9b9c4beb">
-
-
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Week | Happenings | Yari | Mads | Natalie
 -- | -- | -- | -- | --
