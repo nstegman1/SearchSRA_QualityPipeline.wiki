@@ -24,7 +24,7 @@ tool is important because BLAST does not work on the SRA database. The results t
 determine what genomes or metabolisms are found in a particular environment. It can also figure out if a given environment
 has a specific gene, protein, genome, or metabolism, or if a particular gene is conserved across environments. The 
 computations to lead to these conclusions require large computing and storage capabilities, which SearchSRA provides.
-This is a heavily used tool with about 3,000 runs per month of WGS data and about 100TB of data To summarize, SearchSRA
+This is a heavily used tool with about 3,000 runs per month of WGS data and about 100TB of data.To summarize, SearchSRA
 is a tool used to search for a particular gene or genome within metagenomic data stored within the SRA database. Dr. Putonti
 would like to focus on mining for virus genomes in metagenomes within the SRA database. 
 
